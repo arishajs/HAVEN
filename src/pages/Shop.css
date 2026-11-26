@@ -1,0 +1,49 @@
+.shop-section {
+    background: var(--cream);
+    min-height: 550px;
+  }
+  
+  .search-box {
+    background: white;
+    border: 1px solid #e5dfd4;
+    padding: 13px 16px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    color: var(--emerald);
+  }
+  
+  .search-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    font-size: 13px;
+  }
+  
+  .shop-select {
+    height: 48px;
+    border-radius: 0;
+    border-color: #e5dfd4;
+    font-size: 12px;
+    background-color: white;
+  }
+  
+  .shop-select:focus {
+    border-color: var(--emerald);
+    box-shadow: none;
+  }
+  
+  .empty-shop i {
+    font-size: 45px;
+    color: var(--emerald);
+  }
+  
+  .empty-shop h3 {
+    font-size: 28px;
+  }
+  
+  .empty-shop p {
+    color: #888;
+    margin-bottom: 25px;
+  }

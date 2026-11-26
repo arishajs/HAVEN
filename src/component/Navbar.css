@@ -1,0 +1,85 @@
+.haven-navbar {
+    background: var(--cream);
+    padding: 19px 0;
+    border-bottom: 1px solid #e7e1d6;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .haven-logo {
+    color: var(--emerald);
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1;
+  }
+  
+  .haven-logo span {
+    color: #B38D58;
+  }
+  
+  .haven-logo small {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 8px;
+    letter-spacing: 3px;
+    margin-top: 6px;
+    font-weight: 600;
+  }
+  
+  .haven-navbar .nav-link {
+    color: #343B35;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 0.3s;
+  }
+  
+  .haven-navbar .nav-link:hover,
+  .haven-navbar .nav-link.active {
+    color: var(--emerald);
+  }
+  
+  .haven-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+  }
+  
+  .nav-icon {
+    font-size: 19px;
+    color: var(--emerald);
+    position: relative;
+  }
+  
+  .nav-icon:hover {
+    color: #B38D58;
+  }
+  
+  .nav-count {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+    background: var(--emerald);
+    color: white;
+    width: 17px;
+    height: 17px;
+    font-size: 9px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+  }
+  
+  .navbar-toggler {
+    border: none;
+    font-size: 26px;
+    color: var(--emerald);
+    box-shadow: none !important;
+  }
+  
+  @media(max-width: 991px) {
+    .haven-actions {
+      padding: 15px 0;
+    }
+  }

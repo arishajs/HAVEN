@@ -1,0 +1,74 @@
+.haven-footer {
+    background: #153E32;
+    color: white;
+    padding: 70px 0 20px;
+  }
+  
+  .footer-logo {
+    font-size: 40px;
+    margin: 0;
+  }
+  
+  .footer-tagline {
+    letter-spacing: 3px;
+    font-size: 9px;
+    color: #D7C8AF;
+  }
+  
+  .footer-description {
+    color: #c4d0c8;
+    font-size: 12px;
+    line-height: 2;
+    margin: 22px 0;
+    max-width: 290px;
+  }
+  
+  .haven-footer h6 {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+  }
+  
+  .haven-footer a:not(.social-links a) {
+    display: block;
+    color: #c4d0c8;
+    font-size: 12px;
+    margin-bottom: 15px;
+    transition: .3s;
+  }
+  
+  .haven-footer a:hover {
+    color: white;
+  }
+  
+  .social-links {
+    display: flex;
+    gap: 18px;
+  }
+  
+  .social-links a {
+    color: white;
+    font-size: 18px;
+  }
+  
+  .footer-contact-link {
+    color: #D7C8AF !important;
+    letter-spacing: 1px;
+  }
+  
+  .footer-bottom {
+    border-top: 1px solid #426054;
+    margin-top: 55px;
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #c4d0c8;
+  }
+  
+  @media(max-width: 575px) {
+    .footer-bottom {
+      flex-direction: column;
+      gap: 12px;
+    }
+  }

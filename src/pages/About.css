@@ -1,0 +1,46 @@
+.about-section {
+    background: white;
+  }
+  
+  .about-image {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+  }
+  
+  .about-text {
+    color: #777;
+    font-size: 14px;
+    line-height: 2;
+    margin: 25px 0;
+  }
+  
+  .about-values {
+    background: #EEE9DE;
+  }
+  
+  .value-card {
+    background: white;
+    padding: 40px 20px;
+    height: 100%;
+    transition: .3s;
+  }
+  
+  .value-card:hover {
+    transform: translateY(-7px);
+  }
+  
+  .value-card i {
+    color: var(--emerald);
+    font-size: 32px;
+  }
+  
+  .value-card h4 {
+    margin: 20px 0 10px;
+    font-size: 22px;
+  }
+  
+  .value-card p {
+    color: #888;
+    font-size: 13px;
+  }

@@ -1,0 +1,109 @@
+.product-card {
+    background: #fff;
+    height: 100%;
+    transition: 0.3s ease;
+  }
+  
+  .product-image {
+    position: relative;
+    height: 290px;
+    background: #eeeae1;
+    overflow: hidden;
+  }
+  
+  .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 22px;
+    transition: transform 0.5s ease;
+  }
+  
+  .product-card:hover .product-image img {
+    transform: scale(1.08);
+  }
+  
+  .product-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: var(--emerald);
+    color: white;
+    font-size: 9px;
+    letter-spacing: 1px;
+    padding: 7px 10px;
+  }
+  
+  .wishlist-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    border: none;
+    background: white;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    color: var(--emerald);
+  }
+  
+  .wishlist-btn.active {
+    color: #bd4d4d;
+  }
+  
+  .quick-add {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 13px;
+    background: var(--emerald);
+    color: white;
+    border: none;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transform: translateY(100%);
+    transition: 0.3s;
+  }
+  
+  .product-card:hover .quick-add {
+    transform: translateY(0);
+  }
+  
+  .product-info {
+    padding: 19px 16px;
+  }
+  
+  .product-category {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #999;
+    font-size: 9px;
+  }
+  
+  .product-info h5 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 9px 0 15px;
+  }
+  
+  .product-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .product-bottom strong {
+    color: var(--emerald);
+    font-size: 16px;
+  }
+  
+  .product-rating {
+    font-size: 11px;
+    color: #777;
+  }
+  
+  .product-rating i {
+    color: #c49a55;
+    margin-right: 5px;
+  }
